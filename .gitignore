@@ -1,8 +1,23 @@
 ### IntelliJ IDEA ###
+.idea/
+*.iml
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
+
+### Maven ###
+target/
+.mvn/
+mvn.cmd
+mvnw
+mvnw.cmd
+
+### Test Reports ###
+test-output/
+allure-results/
+screenshots/
+*.log
 
 ### Eclipse ###
 .apt_generated
